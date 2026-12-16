@@ -1575,7 +1575,7 @@ function renderTabela() {
 
 /* -------------------------------------------------------------- PRAZO */
 function renderPrazo() {
-  const acima5 = DADOS.filter(d => d.fora && d.idade > 5).length;
+  const acima5 = DADOS.filter(d => d.fora && d.idade > 5 && d.grupo === 'RECAPE').length;
   const confTxt = AGG.porNat.map(p => `${p.nat} ${p.conf}%`).join(" · ");
   el("regua").innerHTML = `
     <div class="alert ok"><span class="ic">✓</span><div class="bd">
